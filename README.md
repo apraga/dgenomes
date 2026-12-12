@@ -7,14 +7,9 @@ data. Follows the
 [YODA](https://handbook.datalad.org/en/latest/basics/101-127-yoda.html)
 principle for reproducible research.
 
-Availabe datasets in GRCh38:
+Available datasets in T2T
 
-- [x] Clinvar (VCF)
-- [x] CADD score
-- [x] dbSNP
-- [x] Reference genome
-- [x] VEP cache
-- [x] snpEFF cache
+- [x] Reference genome (FASTA only)
 
 ## Disclaimer
 
